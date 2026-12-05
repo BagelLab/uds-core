@@ -21,9 +21,9 @@ components:
         valuesFiles:
           - ./values/upstream-values.yaml
     images:
-      - docker.io/grafana/loki:3.5.7
-      - docker.io/nginxinc/nginx-unprivileged:1.29-alpine
-      - docker.io/memcached:1.6.39-alpine
+      - docker.io/grafana/loki:3.7.11
+      - docker.io/nginxinc/nginx-unprivileged:1.31-alpine
+      - docker.io/memcached:1.6.46-alpine
       - ghcr.io/kiwigrid/k8s-sidecar:1.30.10
 
   - name: loki

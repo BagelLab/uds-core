@@ -19,7 +19,7 @@ components:
         valuesFiles:
           - "values/upstream-values.yaml"
     images:
-      - registry.k8s.io/metrics-server/metrics-server:v0.8.0
+      - registry.k8s.io/metrics-server/metrics-server:v0.9.1
 
   - name: metrics-server
     required: false

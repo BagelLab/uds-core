@@ -21,8 +21,8 @@ components:
         valuesFiles:
           - values/upstream-values.yaml
     images:
-      - docker.io/falcosecurity/falco:0.42.0
-      - docker.io/falcosecurity/falcosidekick:2.32.0
+      - docker.io/falcosecurity/falco:0.45.2
+      - docker.io/falcosecurity/falcosidekick:2.35.1
 
   - name: falco
     description: "Deploy Falco"

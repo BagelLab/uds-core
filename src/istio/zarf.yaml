@@ -33,10 +33,10 @@ components:
         valuesFiles:
           - "values/upstream/ztunnel.yaml"
     images:
-      - "docker.io/istio/pilot:1.27.3-distroless"
-      - "docker.io/istio/proxyv2:1.27.3-distroless"
-      - "docker.io/istio/install-cni:1.27.3-distroless"
-      - "docker.io/istio/ztunnel:1.27.3-distroless"
+      - "docker.io/istio/pilot:1.32.2-distroless"
+      - "docker.io/istio/proxyv2:1.32.2-distroless"
+      - "docker.io/istio/install-cni:1.32.2-distroless"
+      - "docker.io/istio/ztunnel:1.32.2-distroless"
 
   - name: istio-controlplane
     required: true

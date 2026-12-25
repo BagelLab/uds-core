@@ -66,7 +66,7 @@ components:
         files:
           - "app-egress-ambient.yaml"
     images:
-      - docker.io/kong/httpbin:0.2.3
+      - docker.io/kong/httpbin:0.3.0
       - hashicorp/http-echo:latest
       - curlimages/curl:latest
 
@@ -78,7 +78,7 @@ components:
         localPath: ./chart
         version: 0.1.0
       - name: podinfo
-        version: 6.9.2
+        version: v7.1.0
         namespace: podinfo
         url: https://github.com/stefanprodan/podinfo.git
         gitPath: charts/podinfo
